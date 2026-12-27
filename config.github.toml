@@ -1,0 +1,3 @@
+baseURL = "https://ftnt-dspille.github.io/fortisoar-use-cases"
+canonifyURLs = false
+relativeURLs = false
