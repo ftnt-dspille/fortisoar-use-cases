@@ -17,6 +17,7 @@ before you run it, what it asks a person, and what a finished run looks like.
 | [Slack](slack/) | Ask for approvals, warn people, answer commands and run incident channels |
 | [CrowdStrike Falcon](crowdstrike/) | Investigate alerts, isolate and clean up hosts, block and hunt files, work with cases |
 | [SentinelOne](sentinelone/) | Explain a threat, isolate and reconnect a computer, hunt and block a file |
+| [FortiGate Cloud](fortigate-cloud/) | Stop an attacker on every FortiGate, find an address, prepare an upgrade, check the fleet |
 | [AWS IAM](aws-iam/) | Investigate, contain, restore and offboard IAM users and roles |
 | [Microsoft security](microsoft/) | Contain an account, triage Sentinel incidents, find risky sharing, pick what to patch first, hunt an address |
 | [Threat intelligence feeds](threat-intel/) | Serve FortiSOAR indicators to FortiGate and FortiSASE |
