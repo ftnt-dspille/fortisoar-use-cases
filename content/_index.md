@@ -11,6 +11,7 @@ before you run it, what it asks a person, and what a finished run looks like.
 
 | Section | What you can do |
 |---|---|
+| [Respond across products](cross-product/) | Isolate a host, lock an account or block a file after an approval in Teams or Slack, and undo it later |
 | [Microsoft Teams](teams/) | Approve changes, answer questions and acknowledge incidents from a Teams channel |
 | [AWS IAM](aws-iam/) | Investigate, contain, restore and offboard IAM users and roles |
 | [Microsoft security](microsoft/) | Contain an account, pick what to patch first, check an address, hunt and keep the evidence |
