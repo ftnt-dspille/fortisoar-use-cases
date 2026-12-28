@@ -13,6 +13,8 @@ before you run it, what it asks a person, and what a finished run looks like.
 |---|---|
 | [Respond across products](cross-product/) | Isolate a host, lock an account or block a file after an approval in Teams or Slack, and undo it later |
 | [Microsoft Teams](teams/) | Approve changes, answer questions and acknowledge incidents from a Teams channel |
+| [CrowdStrike Falcon](crowdstrike/) | Investigate alerts, isolate and clean up hosts, block and hunt files, work with cases |
+| [SentinelOne](sentinelone/) | Explain a threat, isolate and reconnect a computer, hunt and block a file |
 | [AWS IAM](aws-iam/) | Investigate, contain, restore and offboard IAM users and roles |
 | [Microsoft security](microsoft/) | Contain an account, pick what to patch first, check an address, hunt and keep the evidence |
 | [Threat intelligence feeds](threat-intel/) | Serve FortiSOAR indicators to FortiGate and FortiSASE |
