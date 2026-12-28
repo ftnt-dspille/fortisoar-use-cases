@@ -6,12 +6,13 @@ archetype: home
 ---
 
 
-Each use case here solves one problem with FortiSOAR playbooks. A page says what the playbook does, what you need
+Each use case here solves one problem with FortiSOAR, most of them with a playbook. A page says what it does, what you need
 before you run it, what it asks a person, and what a finished run looks like.
 
 | Section | What you can do |
 |---|---|
 | [Respond across products](cross-product/) | Isolate a host, lock an account or block a file after an approval in Teams or Slack, and undo it later |
+| [Run the SOC](soc-operations/) | Cut repeated and harmless alerts, share out the work, hand over a shift, track response times |
 | [Microsoft Teams](teams/) | Approve changes, answer questions and acknowledge incidents from a Teams channel |
 | [Slack](slack/) | Ask for approvals, warn people, answer commands and run incident channels |
 | [CrowdStrike Falcon](crowdstrike/) | Investigate alerts, isolate and clean up hosts, block and hunt files, work with cases |
