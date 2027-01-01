@@ -2,6 +2,7 @@
 title: "FortiSOAR threat feed to FortiSASE"
 linkTitle: "FortiSASE threat feed"
 weight: 80
+cardimage: fortisase-feed-form.png
 description: "Serve a FortiSOAR threat intel dataset as a plain IP list over HTTPS and pull it into FortiSASE as an external threat feed, entirely in the FortiSASE GUI, with the size and count limits that decide how far it scales."
 ---
 
