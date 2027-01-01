@@ -1,6 +1,7 @@
 ---
 title: "Silence known noise"
 weight: 20
+cardimage: rule.png
 description: "Keep alerts that you expect, such as those from a vulnerability scan, out of FortiSOAR until a date you choose."
 ---
 

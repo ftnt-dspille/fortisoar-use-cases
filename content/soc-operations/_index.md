@@ -1,8 +1,11 @@
 ---
 title: "Run the SOC"
 weight: 8
-description: "Cut repeated and harmless alerts, share out the work, hand over a shift, protect sensitive fields and track response times with what is built into FortiSOAR."
+description: "Cut repeated and harmless alerts, share out the work, hand over a shift, protect sensitive fields, close with a reason and track response times."
+hero: {"kicker": "Run the SOC", "headline": "Less noise,", "accent": "clearer handovers", "lead": "Group repeats, share out the work, hand over a shift, require closing reasons and show leadership how fast the team responds.", "button": "Start with repeated alerts", "link": "/soc-operations/group-repeats", "pictures": [{"src": "soc-operations/track-response-times/met.png", "alt": "An alert with its response time targets"}, {"src": "soc-operations/group-repeats/rule.png", "alt": "A rule that groups repeated alerts"}], "stats": [{"n": "13", "label": "use cases"}]}
 ---
+
+{{< hero >}}
 
 The first table needs no other product and no playbook: you set these up in the FortiSOAR settings, and they work on alerts from any
 source.
@@ -35,3 +38,7 @@ Start with the first two pages in the first table. Every alert that you do not h
 {{% notice note %}}
 The people, computers and alerts on these pages are made up. Everything was set up and tried on a lab FortiSOAR.
 {{% /notice %}}
+
+## See each one
+
+{{< cards >}}

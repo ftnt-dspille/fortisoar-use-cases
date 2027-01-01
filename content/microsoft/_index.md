@@ -2,8 +2,10 @@
 title: "Microsoft security"
 weight: 30
 description: "Contain an Entra ID account, triage Sentinel incidents, find risky sharing, pick what to patch first, and hunt in Azure Data Explorer."
+hero: {"kicker": "Microsoft security", "headline": "Accounts, incidents", "accent": "and risky sharing", "lead": "Contain an account, triage Sentinel incidents, find risky sharing, pick what to patch first and hunt an address.", "button": "Contain an account", "link": "/microsoft/contain-an-account", "pictures": [{"src": "microsoft/hunt-an-address/mock.png", "alt": "Rows in a mock Azure Data Explorer"}, {"src": "microsoft/contain-an-account/mock.png", "alt": "A mock Microsoft page after an account was contained"}, {"src": "microsoft/patch-these-first/mock.png", "alt": "A mock Microsoft page with vulnerabilities"}], "stats": [{"n": "7", "label": "use cases"}]}
 ---
 
+{{< hero >}}
 
 Seven playbooks, one for each connector. They work on their own, so set up only the one you need.
 
@@ -21,3 +23,7 @@ Seven playbooks, one for each connector. They work on their own, so set up only 
 The first four ran against mock Microsoft services, so every account, device and CVE is made up. They have not run against a
 real tenant yet. The last three ran in a Microsoft test tenant. Try them all in a test tenant first.
 {{% /notice %}}
+
+## See each one
+
+{{< cards >}}

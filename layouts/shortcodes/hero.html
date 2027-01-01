@@ -1,0 +1,56 @@
+{{- /* Dark banner for a landing page: headline, button, rotating screenshots and stat tiles. Text comes from the page's "hero" front matter. Also carries the styles for the cards and flow shortcodes. */ -}}
+{{- $h := .Page.Params.hero -}}
+{{- $n := len $h.pictures -}}
+<div class="hh{{ if .Page.IsHome }} hh-home{{ end }}">
+  <div class="hh-grid">
+    <div>
+      <div class="hh-kicker">{{ $h.kicker }}</div>
+      <div class="hh-title">{{ $h.headline }} <span>{{ $h.accent }}</span></div>
+      <p class="hh-lead">{{ $h.lead }}</p>
+      {{- with $h.button }}<a class="hh-btn" href="{{ (site.GetPage $h.link).RelPermalink }}">{{ . }} &rarr;</a>{{ end }}
+    </div>
+    <div class="hh-shots hh-n{{ $n }}">
+      {{- range $i, $p := $h.pictures }}
+      <img src="{{ relURL $p.src }}" alt="{{ $p.alt }}" style="animation-delay:{{ sub (mul $i 4) 1 }}s">
+      {{- end }}
+    </div>
+  </div>
+  {{- with $h.stats }}
+  <div class="hh-stats">{{ range . }}<div><b>{{ .n }}</b><span>{{ .label }}</span></div>{{ end }}</div>
+  {{- end }}
+</div>
+<style>
+article>h1:has(~ .hh){display:none}
+.hh{position:relative;overflow:hidden;border-radius:14px;margin:0 0 2rem;padding:2rem 1.8rem;color:#f2f2f2;background:radial-gradient(900px 420px at 0% 0%,rgba(218,41,28,.55),transparent 60%),radial-gradient(700px 400px at 100% 100%,rgba(47,111,179,.45),transparent 60%),#0b0d12}
+.hh-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.6rem;align-items:center}
+.hh-kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:#ff8a80;font-weight:700}
+.hh-title{font-size:2.3rem;line-height:1.1;margin:.6rem 0 .8rem;color:#fff;font-weight:800}
+.hh-title span{color:#ff7a6e}
+.hh .hh-lead{font-size:1.05rem;line-height:1.55;color:#d6d9e0;margin:0 0 1.2rem}
+.hh a.hh-btn{display:inline-block;background:#da291c;color:#fff!important;text-decoration:none!important;padding:.7rem 1.2rem;border-radius:8px;font-weight:700}
+.hh a.hh-btn:hover{background:#f03a2c}
+.hh-shots{position:relative;aspect-ratio:16/10;border-radius:12px;overflow:hidden;border:1px solid #2a3140;box-shadow:0 20px 60px rgba(0,0,0,.55);background:#11151f}
+.hh .hh-shots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;margin:0;opacity:0}
+.hh .hh-shots img:first-child{opacity:1}
+.hh .hh-n2 img{animation:hh2 8s infinite}
+.hh .hh-n3 img{animation:hh3 12s infinite}
+.hh .hh-n4 img{animation:hh4 16s infinite}
+@keyframes hh2{0%{opacity:0}6%,50%{opacity:1}56%,100%{opacity:0}}
+@keyframes hh3{0%{opacity:0}4%,33%{opacity:1}37%,100%{opacity:0}}
+@keyframes hh4{0%{opacity:0}3%,25%{opacity:1}28%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.hh .hh-shots img{animation:none!important}}
+.hh-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.8rem;margin-top:1.6rem}
+.hh-stats div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:.7rem .9rem}
+.hh-stats b{display:block;font-size:1.8rem;color:#fff;line-height:1.15}
+.hh-stats span{color:#aab0bc;font-size:.86rem}
+.uc-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));gap:1rem;margin:1rem 0 2rem}
+.uc-cards a.uc-card{display:flex;flex-direction:column;border:1px solid rgba(128,128,128,.35);border-radius:12px;overflow:hidden;text-decoration:none!important;color:inherit!important;transition:transform .15s,box-shadow .15s}
+.uc-cards a.uc-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.25);border-color:#da291c}
+.uc-cards .uc-card img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top left;margin:0;border-bottom:1px solid rgba(128,128,128,.35)}
+.uc-card strong{display:block;padding:.7rem .9rem 0;font-size:1.05rem}
+.uc-card span{display:block;padding:.25rem .9rem .9rem;font-size:.9rem;opacity:.8;line-height:1.45}
+.uc-flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:.5rem;margin:1rem 0 2rem}
+.uc-flow div{flex:1 1 9rem;border:1px solid rgba(128,128,128,.35);border-top:4px solid #da291c;border-radius:10px;padding:.7rem .8rem}
+.uc-flow b{display:block}
+.uc-flow span{font-size:.86rem;opacity:.8}
+</style>

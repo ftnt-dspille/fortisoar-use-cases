@@ -1,0 +1,2 @@
+{{- /* A left-to-right chain of steps from the "flow" front matter. */ -}}
+<div class="uc-flow">{{ range .Page.Params.flow }}<div><b>{{ .step }}</b><span>{{ .text }}</span></div>{{ end }}</div>

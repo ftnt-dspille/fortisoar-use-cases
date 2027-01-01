@@ -2,7 +2,10 @@
 title: "SentinelOne"
 weight: 14
 description: "Explain a threat, isolate and reconnect a computer, hunt and block a file, and report vulnerable applications in SentinelOne from FortiSOAR."
+hero: {"kicker": "SentinelOne", "headline": "Explain the threat,", "accent": "then contain it", "lead": "Explain a threat, isolate and reconnect a computer, hunt and block a file, and report vulnerable applications.", "button": "Set it up", "link": "/sentinelone/setup", "pictures": [{"src": "sentinelone/explain-a-threat/run.png", "alt": "A finished playbook run that explains a threat"}, {"src": "sentinelone/hunt-and-block/run.png", "alt": "A finished playbook run that hunts and blocks a file"}], "stats": [{"n": "5", "label": "use cases"}]}
 ---
+
+{{< hero >}}
 
 Five use cases that work on a SentinelOne threat from start to finish. Each writes one plain sentence in `summary` that says what
 was changed.
@@ -24,3 +27,7 @@ real console yet. Start with a test computer.
 
 The connector has more sample playbooks, for collecting logs and for a report on all computers. See
 [its README](https://github.com/ftnt-dspille/connector-sentinelone-v2#sample-playbooks).
+
+## See each one
+
+{{< cards >}}

@@ -1,0 +1,20 @@
+{{- /* Picture cards. With "cards" front matter, show those; otherwise one card per child page, using its "cardimage" or the most telling picture beside it. */ -}}
+<div class="uc-cards">
+{{- with .Page.Params.cards }}
+  {{- range . }}
+<a class="uc-card" href="{{ (site.GetPage .link).RelPermalink }}"><img src="{{ relURL .image }}" alt="" loading="lazy"><strong>{{ .title }}</strong><span>{{ .text }}</span></a>
+  {{- end }}
+{{- else }}
+  {{- range .Page.Pages }}
+    {{- if not (in (slice "setup" "connector-reference" "build-a-use-case") (path.Base (.RelPermalink | strings.TrimSuffix "/index.html" | strings.TrimSuffix ".html"))) }}
+    {{- $page := . }}
+    {{- $pick := false }}
+    {{- with .Params.cardimage }}{{ $pick = $page.Resources.GetMatch . }}{{ end }}
+    {{- range slice "teams.png" "slack.png" "falcon.png" "crowdstrike.png" "mock.png" "mock-user.png" "form.png" "*entries.png" "*feeds.png" "run.png" "*-run.png" "*.png" }}
+      {{- if not $pick }}{{ $pick = $page.Resources.GetMatch . }}{{ end }}
+    {{- end }}
+<a class="uc-card" href="{{ .RelPermalink }}">{{ with $pick }}<img src="{{ .RelPermalink }}" alt="" loading="lazy">{{ end }}<strong>{{ .Title }}</strong><span>{{ .Description }}</span></a>
+    {{- end }}
+  {{- end }}
+{{- end }}
+</div>

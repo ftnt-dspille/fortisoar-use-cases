@@ -1,6 +1,7 @@
 ---
 title: "Share out new alerts"
 weight: 30
+cardimage: assignment.png
 description: "Give every new alert of a kind to the next analyst in turn, and skip people who are off shift or on leave."
 ---
 

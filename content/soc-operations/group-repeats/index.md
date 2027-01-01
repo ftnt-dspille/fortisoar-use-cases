@@ -1,6 +1,7 @@
 ---
 title: "Group repeated alerts"
 weight: 10
+cardimage: rule.png
 description: "Link alerts about the same computer and address to the first one as they arrive, and raise their severity."
 ---
 

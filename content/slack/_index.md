@@ -2,7 +2,10 @@
 title: "Slack"
 weight: 11
 description: "Ask for approvals, warn people, answer commands and run incident channels in Slack from FortiSOAR."
+hero: {"kicker": "Slack", "headline": "Ask, warn and act", "accent": "from Slack", "lead": "Ask before isolating a computer, warn a person about their account, answer commands and run incident channels.", "button": "Set it up", "link": "/slack/setup", "pictures": [{"src": "slack/ask-before-isolating/form.png", "alt": "A mock Slack form asking whether to isolate a computer"}, {"src": "cross-product/lock-an-account/slack.png", "alt": "A mock Slack channel where an analyst approved locking an account"}], "stats": [{"n": "4", "label": "use cases"}]}
 ---
+
+{{< hero >}}
 
 Bring the people who decide into FortiSOAR without giving them a FortiSOAR login. They answer in Slack, and the playbook knows who
 answered.
@@ -23,3 +26,7 @@ For an approval in Slack that also locks an account and opens a ServiceNow incid
 The runs on these pages used a mock Slack, so every person, channel and computer is made up. The connector has not been tested in a
 real Slack workspace yet. Try it in a test workspace first.
 {{% /notice %}}
+
+## See each one
+
+{{< cards >}}

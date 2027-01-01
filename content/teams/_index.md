@@ -3,7 +3,10 @@ title: "Microsoft Teams and FortiSOAR"
 linkTitle: "Microsoft Teams"
 weight: 10
 description: "What FortiSOAR does with Microsoft Teams: approvals, multi-question forms, channel cards, threads and chat commands, with the playbooks behind each one."
+hero: {"kicker": "Microsoft Teams", "headline": "Decisions in the channel", "accent": "your team already reads", "lead": "Approve changes, answer questions and acknowledge incidents without leaving Teams.", "button": "Set it up", "link": "/teams/setup", "pictures": [{"src": "cross-product/block-a-file/teams.png", "alt": "A mock Teams channel asking whether to block a file on all hosts"}, {"src": "teams/noc-change-and-outage/noc-designer.png", "alt": "A FortiSOAR playbook that asks in Teams"}], "stats": [{"n": "6", "label": "use cases"}]}
 ---
+
+{{< hero >}}
 
 FortiSOAR runs the playbook. Teams is where the people are. Together they let an analyst or an on-call engineer
 answer a decision that a playbook needs, in the chat tool they already have open, while the playbook waits.
@@ -32,3 +35,7 @@ thread and reply. The FortiSOAR side sends the manual input; the bot posts the c
 - A FortiSOAR appliance with the three playbooks in the **Teams Forms Lab** collection.
 - The **Microsoft Teams v2** connector configured against the tenant.
 - The card sender and the click listener running (see [Setup](setup/)), so clicks reach FortiSOAR.
+
+## See each one
+
+{{< cards >}}

@@ -2,8 +2,10 @@
 title: "AWS IAM"
 weight: 20
 description: "13 playbooks to investigate, contain, restore, change, offboard and audit AWS IAM users and roles."
+hero: {"kicker": "AWS IAM", "headline": "A leaked key,", "accent": "contained and restored", "lead": "Investigate, contain, restore and offboard IAM users and roles.", "button": "Set it up", "link": "/aws-iam/setup", "pictures": [{"src": "aws-iam/investigate-and-contain/mock-user.png", "alt": "A mock AWS user with access denied and keys inactive"}, {"src": "aws-iam/investigate-and-contain/isolate-run.png", "alt": "A finished playbook run that isolates a user"}], "stats": [{"n": "4", "label": "use case pages"}]}
 ---
 
+{{< hero >}}
 
 Thirteen playbooks for the moments when an AWS IAM user, role or access key becomes a security problem. Each one does
 one job, reads the result back from AWS, and writes a plain summary.
@@ -30,3 +32,7 @@ Start with [Setup](setup/).
 The runs on these pages used a mock AWS account, so every user, key and account number is made up. The playbooks have
 not run against a real AWS account yet. Try them in a test account first.
 {{% /notice %}}
+
+## See each one
+
+{{< cards >}}

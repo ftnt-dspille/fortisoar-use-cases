@@ -1,6 +1,7 @@
 ---
 title: "Track response times"
 weight: 60
+cardimage: met.png
 description: "Give every alert a time by which somebody must react, and see at a glance whether you made it."
 ---
 

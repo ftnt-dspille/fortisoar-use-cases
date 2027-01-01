@@ -2,7 +2,10 @@
 title: "CrowdStrike Falcon"
 weight: 12
 description: "Investigate alerts, isolate and clean up hosts, block and hunt files, and work with cases in CrowdStrike Falcon from FortiSOAR."
+hero: {"kicker": "CrowdStrike Falcon", "headline": "From detection", "accent": "to a clean host", "lead": "Investigate alerts, isolate and clean up hosts, block and hunt files, and work with cases.", "button": "Set it up", "link": "/crowdstrike/setup", "pictures": [{"src": "crowdstrike/isolate-a-host/falcon.png", "alt": "A contained host in a mock CrowdStrike console"}, {"src": "crowdstrike/release-a-file/falcon.png", "alt": "A mock CrowdStrike console after a file was released"}], "stats": [{"n": "18", "label": "use cases"}]}
 ---
+
+{{< hero >}}
 
 These use cases start from an open alert. They take the host, file or alert from it, do one job in Falcon from end to end,
 and write the result on the alert as a comment. You do not have to change consoles.
@@ -60,3 +63,7 @@ alert and writes its result there.
 
 The connector has more playbooks than these, for example for Falcon workflows and local users. See
 [its list of use cases](https://github.com/ftnt-dspille/connector-crowdstrike-falcon-v2/blob/main/docs/use-cases.md).
+
+## See each one
+
+{{< cards >}}

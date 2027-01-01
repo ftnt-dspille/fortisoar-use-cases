@@ -2,7 +2,10 @@
 title: "FortiGate Cloud"
 weight: 16
 description: "Block an attacker on every FortiGate, look up an address, prepare a firmware upgrade and check the whole fleet through FortiGate Cloud from FortiSOAR."
+hero: {"kicker": "FortiGate Cloud", "headline": "One playbook,", "accent": "every FortiGate", "lead": "Stop an attacker on every FortiGate, find an address, prepare an upgrade and check the fleet.", "button": "Set it up", "link": "/fortigate-cloud/setup", "pictures": [{"src": "fortigate-cloud/contain-an-attacker/run.png", "alt": "A finished playbook run that contains an attacker"}, {"src": "fortigate-cloud/find-an-address/run.png", "alt": "A finished playbook run that finds an address"}], "stats": [{"n": "9", "label": "use cases"}]}
 ---
+
+{{< hero >}}
 
 FortiSOAR reaches your FortiGates through FortiGate Cloud, so it needs no direct connection to them. Each playbook writes in `summary` what it
 changed and what it read back afterwards.
@@ -26,3 +29,7 @@ The runs on these pages used real FortiGates in a lab account. The serial number
 {{% /notice %}}
 
 FortiGate Cloud is now also called FortiManagement Cloud. The connector works the same with both names.
+
+## See each one
+
+{{< cards >}}
